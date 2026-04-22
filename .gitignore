@@ -1,0 +1,15 @@
+
+# === temp 2026-04-22: non-CI/CD files (artifact: _backup/2026-04-22-pre-cicd/sellout-ai-captcha-images-solver/) ===
+.DS_Store
+README-sellout-ai-captcha-images-solver.md
+captchas/.DS_Store
+test_artifacts/TEST_REPORT.md
+test_artifacts/overlay_1.png
+test_artifacts/overlay_2.png
+test_artifacts/overlay_3.png
+test_artifacts/overlay_4.png
+test_artifacts/overlay_5.png
+test_artifacts/test_artifacts_gen.py
+test_artifacts/test_run.log
+test_artifacts/test_summary.json
+test_artifacts_gen.py
